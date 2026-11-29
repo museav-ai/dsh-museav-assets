@@ -95,8 +95,6 @@
 - **接入发版门禁** —— 与另外三个 dsh 插件同一套：`scripts/prepublish-gate.mjs` +
   `scripts/readme-gate.mjs` + `scripts/gate-lib.mjs`（gate-lib 是 prepublish-gate 的
   import 依赖，必须一起拷，否则 `ERR_MODULE_NOT_FOUND`），接在 `prepublishOnly` 末尾。
-  真源在 `CortexOS/scripts/release-gate/`，改逻辑改真源，再用
-  `check-release-gate-sync.mjs --fix` 同步 —— **别在本仓就地改**。
   为什么补：本仓此前是五个插件里唯一没接门禁的（`prepublishOnly` 只跑 `check && test`），
   四条产物契约和 README 首屏契约都不过。
 - **README 首屏对齐 `open_source_project_baseline`** —— 居中品牌标题 + 4 个
