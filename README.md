@@ -15,6 +15,10 @@
   <strong><a href="#web-安装">安装</a></strong> · <a href="#工作台入口">快速上手</a> · <a href="LICENSE">MIT 许可证</a>
 </p>
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/dsh-museav-assets/shot-workbench.webp" width="720" alt="DSH 里的 Museav 工作台：出图台、模板与画幅选择、MUSE AV 精选灵感">
+</p>
+
 ## Why This
 
 | | 本插件 | `mcp__cs__*` 工具 | 直接敲 CLI |

@@ -15,6 +15,10 @@
   <strong><a href="#install-in-dsh-web">Install</a></strong> · <a href="#workspace-entry">Quick start</a> · <a href="LICENSE">MIT License</a>
 </p>
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/dsh-museav-assets/shot-workbench.webp" width="720" alt="The Museav workspace inside DSH: generation desk, templates and aspect ratios, featured inspiration from MUSE AV">
+</p>
+
 ## Workspace entry
 
 Open **Museav** from the global left sidebar. The previous session-specific Assets tab is no longer registered. Existing projects and generation records remain available through the local **museav CLI**. Featured inspiration comes from MUSE AV's public API; the platform automatically selects the model for each generation.
