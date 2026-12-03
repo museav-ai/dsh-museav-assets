@@ -1,20 +1,18 @@
-<h1 align="center">🖼️ dsh-museav-assets</h1>
+<h1 align="center"><img src="icon.svg" width="40" height="40" align="absmiddle" alt=""> dsh-museav-assets</h1>
+
+<p align="center"><strong>简体中文</strong> / <a href="README.en.md">English</a></p>
+
+<p align="center">在 DSH 里创作、探索灵感并管理素材：从左侧「Museav」入口打开独立工作台，查看精选作品和可用模型，用提示词或模板出图，按项目管理素材与作品。</p>
 
 <p align="center">
-  <strong>在 DSH 里创作、探索灵感并管理素材。</strong><br>
-  从左侧「Museav」入口打开独立工作台，查看精选作品和可用模型，<br>
-  使用提示词或模板出图，并按项目管理素材与作品。
+  <a href="https://www.npmjs.com/package/@dsh-plugins/dsh-museav-assets"><img alt="npm 版本" src="https://img.shields.io/npm/v/%40dsh-plugins%2Fdsh-museav-assets?style=flat"></a>
+  <a href="https://www.npmjs.com/package/@dsh-plugins/dsh-museav-assets"><img alt="npm 下载量" src="https://img.shields.io/npm/dm/%40dsh-plugins%2Fdsh-museav-assets?style=flat"></a>
+  <a href="https://github.com/museav-ai/dsh-museav-assets/actions/workflows/ci.yml?query=branch%3Amain"><img alt="main 分支 CI 状态" src="https://img.shields.io/github/actions/workflow/status/museav-ai/dsh-museav-assets/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="许可证" src="https://img.shields.io/github/license/museav-ai/dsh-museav-assets?style=flat"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@dsh-plugins/dsh-museav-assets"><img src="https://img.shields.io/npm/v/%40dsh-plugins%2Fdsh-museav-assets?style=for-the-badge&color=4d6bfe&logo=npm&label=npm" alt="npm" /></a>
-  <img src="https://img.shields.io/badge/runtime_deps-0-5A9E6F?style=for-the-badge" alt="runtime deps" />
-  <img src="https://img.shields.io/badge/license-MIT-777?style=for-the-badge" alt="MIT" />
-  <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/DeepSeek_Harness-Plugin-4d6bfe?style=for-the-badge" alt="DSH Plugin" /></a>
-</p>
-
-<p align="center">
-  <a href="README.en.md">English</a> | 中文
+  <strong><a href="#web-安装">安装</a></strong> · <a href="#工作台入口">快速上手</a> · <a href="LICENSE">MIT 许可证</a>
 </p>
 
 ## Why This

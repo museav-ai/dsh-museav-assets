@@ -1,6 +1,21 @@
-# dsh-museav-assets
+<h1 align="center"><img src="icon.svg" width="40" height="40" align="absmiddle" alt=""> dsh-museav-assets</h1>
 
-A **Museav** workspace for DeepSeek Harness: browse featured inspiration and available models, generate images, and manage project assets and works in one place.
+<p align="center"><a href="README.md">简体中文</a> / <strong>English</strong></p>
+
+<p align="center">A Museav workspace for DeepSeek Harness: browse featured inspiration and available models, generate images, and manage project assets and works in one place.</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/@dsh-plugins/dsh-museav-assets"><img alt="npm version" src="https://img.shields.io/npm/v/%40dsh-plugins%2Fdsh-museav-assets?style=flat"></a>
+  <a href="https://www.npmjs.com/package/@dsh-plugins/dsh-museav-assets"><img alt="npm downloads" src="https://img.shields.io/npm/dm/%40dsh-plugins%2Fdsh-museav-assets?style=flat"></a>
+  <a href="https://github.com/museav-ai/dsh-museav-assets/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI status on main" src="https://img.shields.io/github/actions/workflow/status/museav-ai/dsh-museav-assets/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/museav-ai/dsh-museav-assets?style=flat"></a>
+</p>
+
+<p align="center">
+  <strong><a href="#install-in-dsh-web">Install</a></strong> · <a href="#workspace-entry">Quick start</a> · <a href="LICENSE">MIT License</a>
+</p>
+
+## Workspace entry
 
 Open **Museav** from the global left sidebar. The previous session-specific Assets tab is no longer registered. Existing projects and generation records remain available through the local **museav CLI**. Featured inspiration comes from MUSE AV's public API; the platform automatically selects the model for each generation.
 
