@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.5.0](https://github.com/museav-ai/dsh-museav-assets/compare/v0.4.1...v0.5.0) (2026-12-04)
+
+
+### ✨ Features
+
+* 增加平台套图并跟随 DSH 深浅主题 ([7eff463](https://github.com/museav-ai/dsh-museav-assets/commit/7eff46375748b9c3a5caa8b71a639de1a50e4bc6))
+
+
+### 📝 Documentation
+
+* **readme:** 首屏按 readme-gate v2 重排 ([c579f1f](https://github.com/museav-ai/dsh-museav-assets/commit/c579f1f9f716f3507bf7f507056e931997a70b7d))
+* **readme:** 首屏补真实产品截图 ([a06b428](https://github.com/museav-ai/dsh-museav-assets/commit/a06b4283312f8c14f2cba09171a41021a434bed9))
+
+
+### 🧱 重构
+
+* 解除对私有维护环境的依赖 ([b90c06c](https://github.com/museav-ai/dsh-museav-assets/commit/b90c06ce28905e6d02e4b9ace1aef3b54d668c4f))
+
 ## [0.4.1](https://github.com/webkubor/dsh-museav-assets/compare/v0.4.0...v0.4.1) (2026-11-10)
 
 
