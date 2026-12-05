@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.1](https://github.com/museav-ai/dsh-museav-assets/compare/v0.5.0...v0.5.1) (2026-12-05)
+
+
+### 🐛 Bug Fixes
+
+* 仓库地址迁移到 museav-ai 组织 ([c3435b6](https://github.com/museav-ai/dsh-museav-assets/commit/c3435b6c43fb9bad496704565e29fed1b036af0c))
+
 ## [0.5.0](https://github.com/museav-ai/dsh-museav-assets/compare/v0.4.1...v0.5.0) (2026-12-04)
 
 
