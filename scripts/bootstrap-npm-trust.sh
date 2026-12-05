@@ -25,7 +25,7 @@ if [ "${1:-}" != "--inner" ]; then
 fi
 
 PKG="@dsh-plugins/dsh-museav-assets"
-REPO="webkubor/dsh-museav-assets"
+REPO="museav-ai/dsh-museav-assets"
 WORKFLOW="publish.yml"
 
 npmrc=$(mktemp)

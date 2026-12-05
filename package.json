@@ -54,12 +54,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/webkubor/dsh-museav-assets.git"
+    "url": "git+https://github.com/museav-ai/dsh-museav-assets.git"
   },
   "bugs": {
-    "url": "https://github.com/webkubor/dsh-museav-assets/issues"
+    "url": "https://github.com/museav-ai/dsh-museav-assets/issues"
   },
-  "homepage": "https://github.com/webkubor/dsh-museav-assets#readme",
+  "homepage": "https://github.com/museav-ai/dsh-museav-assets#readme",
   "publishConfig": {
     "access": "public"
   },
