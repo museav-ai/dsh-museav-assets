@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/museav-ai/dsh-museav-assets/compare/v0.6.0...v0.6.1) (2026-12-11)
+
+
+### 📝 Documentation
+
+* 图床素材路径跟随 free-imgbed 按类型分区迁移 ([849b077](https://github.com/museav-ai/dsh-museav-assets/commit/849b0771fbdbbe7a7ad8e132dba20e4888d1b66f))
+
 ## [0.6.0](https://github.com/museav-ai/dsh-museav-assets/compare/v0.5.1...v0.6.0) (2026-12-10)
 
 
