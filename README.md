@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/dsh-museav-assets/shot-workbench.webp" width="720" alt="DSH 里的 Museav 工作台：出图台、模板与画幅选择、MUSE AV 精选灵感">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/dsh-museav-assets/shot-workbench.webp" width="720" alt="DSH 里的 Museav 工作台：出图台、模板与画幅选择、MUSE AV 精选灵感">
 </p>
 
 ## Why This

@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/dsh-museav-assets/shot-workbench.webp" width="720" alt="The Museav workspace inside DSH: generation desk, templates and aspect ratios, featured inspiration from MUSE AV">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/dsh-museav-assets/shot-workbench.webp" width="720" alt="The Museav workspace inside DSH: generation desk, templates and aspect ratios, featured inspiration from MUSE AV">
 </p>
 
 ## Workspace entry
